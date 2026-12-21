@@ -1,35 +1,34 @@
-<p align="center">
-  <img src="img/max-sanchez.webp" width="130" style="border-radius: 50%;" alt="Max Sánchez Massó">
+<a href="https://ismeduza.github.io/IsMeduza/avatar/"><img src="img/avatares.svg" width="100%" alt="Seis avatares cuyas cabezas en forma de rombo saltan de un cuerpo al siguiente. Pulsa para jugar."></a>
+
+<br>
+
+<img src="img/max-sanchez.webp" width="88" align="right" alt="Max Sánchez">
+
+### Hola, soy Max
+
+Hago webs a medida en Girona con [**Webnou**](https://webnou.com): webs para negocios, tiendas online, reservas y plataformas privadas.
+
+**Ver antes de pagar.** Primero te enseño tu web hecha, con precio cerrado, y solo la pagas si te convence.
+
+<br clear="right">
+
+**Mis trabajos** → [webnou.com/proyectos](https://webnou.com/proyectos)
+
+**Hablamos** → [hola@webnou.com](mailto:hola@webnou.com) · [LinkedIn](https://www.linkedin.com/in/esmaxsm/)
+
+<sub>React · TypeScript · GSAP · Cloudflare</sub>
+
+**Juega con mi avatar** → [ismeduza.github.io/IsMeduza/avatar](https://ismeduza.github.io/IsMeduza/avatar/)
+
+<p>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#cristal-violeta"><img src="img/estilos/cristal-violeta.png" width="11.5%" alt="Cristal"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#commits-commit"><img src="img/estilos/commits-commit.png" width="11.5%" alt="Commits"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#orbita-brasa"><img src="img/estilos/orbita-brasa.png" width="11.5%" alt="Órbita"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#jersey-violeta"><img src="img/estilos/jersey-violeta.png" width="11.5%" alt="Jersey"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#liquido-chicle"><img src="img/estilos/liquido-chicle.png" width="11.5%" alt="Líquido"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#papel-oceano"><img src="img/estilos/papel-oceano.png" width="11.5%" alt="Papel"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#arcilla-menta"><img src="img/estilos/arcilla-menta.png" width="11.5%" alt="Arcilla"></a>
+<a href="https://ismeduza.github.io/IsMeduza/avatar/#noche-brasa"><img src="img/estilos/noche-brasa.png" width="11.5%" alt="Noche"></a>
 </p>
 
-<h1 align="center">Hola, soy Max Sánchez Massó</h1>
-
-<p align="center"><b>Diseño y desarrollo web</b> · Fundador de <a href="https://webnou.com">Webnou</a> · Girona y en remoto</p>
-
-<p align="center">
-  <a href="https://webnou.com"><img src="https://img.shields.io/badge/Web-webnou.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Webnou"></a>
-  <a href="https://www.linkedin.com/in/esmaxsm/"><img src="https://img.shields.io/badge/LinkedIn-esmaxsm-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:hola@webnou.com"><img src="https://img.shields.io/badge/Email-hola@webnou.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-Creo webs a medida, tiendas online y plataformas privadas para negocios que quieren conseguir clientes.
-
-### Proyectos recientes
-
-| Proyecto | Qué es | Tecnología |
-|---|---|---|
-| [AUTO JUNG](https://autojung.es/) | Web y plataforma para una compraventa e importación de coches por Europa, en nueve idiomas | JavaScript · Cloudflare Workers · D1 · Workers AI |
-| [TestCarnet](https://testcarnet.com) | Plataforma de tests teóricos DGT con simulacros, ranking y portal para autoescuelas (producto propio) | React · TypeScript · Cloudflare Pages · D1 |
-| [Pau Navarro Ferrer](https://pau.webnou.com/) | Web oficial de un piloto de rally raid, en tres idiomas | JavaScript · Vite · GSAP · Cloudflare Pages |
-| [Webnou](https://webnou.com) | Mi estudio: portfolio, servicios y forma de trabajar (producto propio) | React · TypeScript · GSAP · Cloudflare Pages |
-
-### Herramientas
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+<sub>[Código abierto](avatar/README.md) con licencia [MIT](LICENSE) · [Añade tu estilo](.github/CONTRIBUTING.md)</sub>

@@ -1,0 +1,16 @@
+name: Idea
+description: Un estilo, una paleta, un sonido o una mejora
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Tu idea
+    validations:
+      required: true
+  - type: checkboxes
+    id: hacerlo
+    attributes:
+      label: Colaborar
+      options:
+        - label: Me gustaría hacerlo yo

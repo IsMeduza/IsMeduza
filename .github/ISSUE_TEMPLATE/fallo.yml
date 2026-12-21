@@ -1,0 +1,23 @@
+name: Algo falla
+description: El avatar no se ve, no suena o hace algo raro
+labels: [bug]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasa
+      description: Qué hiciste, qué esperabas y qué ocurrió
+    validations:
+      required: true
+  - type: input
+    id: enlace
+    attributes:
+      label: Estilo y paleta
+      placeholder: "#cristal-violeta"
+  - type: input
+    id: equipo
+    attributes:
+      label: Navegador y dispositivo
+      placeholder: Safari en un iPhone 15
+    validations:
+      required: true
